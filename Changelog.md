@@ -3,7 +3,7 @@
 - Complete redesign
 - Intoduce custom repos
 - Using an pagination tp handle larger lists
-- **<open page="request" title="Description API" src="https://raw.githubusercontent.com/wiki/DerGoogler/MMRL/Description-API.md">Description API</open>** has been changed. Some components may be removed or not available.
+- **<open page="request" title="Description API" url="https://raw.githubusercontent.com/wiki/DerGoogler/MMRL/Description-API.md">Description API</open>** has been changed. Some components may be removed or not available.
 - Some settings has been removed
 - Added options to change the accent color
 - Improved dark mode

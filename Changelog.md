@@ -1,4 +1,4 @@
-<divider><h1>1.6.0 - Beta</h1></divider>
+<divider><h1>1.6.0 (Beta)</h1></divider>
 
 - Complete redesign
 - Intoduce custom repos

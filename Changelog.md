@@ -1,10 +1,13 @@
-<divider><h1>1.6.0</h1></divider>
+<divider><h1>1.6.0 - Beta</h1></divider>
 
 - Complete redesign
 - Intoduce custom repos
 - Using an pagination tp handle larger lists
 - **Discription API** has been changed. Some components may be removed or not available.
-- 
+- Some settings has been removed
+- Added options to change the accent color
+- Improved dark mode
+- Improved search
 
 <divider><h1>1.4.1</h1></divider>
 

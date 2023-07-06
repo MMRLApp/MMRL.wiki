@@ -1,4 +1,4 @@
-<divider><h1>1.6.0 (Beta)</h1></divider>
+# 1.6.0 (Beta)
 
 - Complete redesign
 - Intoduce custom repos
@@ -9,7 +9,7 @@
 - Improved dark mode
 - Improved search
 
-<divider><h1>1.4.1</h1></divider>
+# 1.4.1
 
 - Fix white statusbar
 - Design improvements

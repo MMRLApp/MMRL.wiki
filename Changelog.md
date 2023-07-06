@@ -1,4 +1,4 @@
-# 1.6.0
+<divider><h1>1.6.0</h1></divider>
 
 - Complete redesign
 - Intoduce custom repos
@@ -6,26 +6,7 @@
 - **Discription API** has been changed. Some components may be removed or not available.
 - 
 
-# 1.4.1
-
-## Code
-
-- Fixed Android version
-- Removed `setPref` & `getPref`. Now should be merged to the new API
-- Depen. updated
-- Added fake url system
-- Removed DAPI
-- Moved Download and Install button to an dialog
-- Added translations
-- Added some support for Magisk Delta (by @HuskyDG)
-- Improved Webpack
-- `AlertDialog` supports now JSX Elements
-- Added `Magisk` class and `MagiskBoot` class
-- Logger has been rewritten
-- Workspace cleanups
--
-
-## App
+<divider><h1>1.4.1</h1></divider>
 
 - Fix white statusbar
 - Design improvements

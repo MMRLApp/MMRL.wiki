@@ -1,5 +1,11 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.6.2
+
+- Fixed Description API overflow
+- Added a check for low quality modules
+- Some D-API improvements
+
 # 1.6.1
 
 - Added comments to modules (can also disabled via your `module.prop` file)

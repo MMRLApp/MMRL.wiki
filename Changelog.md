@@ -1,3 +1,34 @@
+<img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
+
+# 1.6.1
+
+- Added comments to modules (can also disabled via your `module.prop` file)
+- Added an Activity to view the module specs
+- Update NoRootActivity
+- Updated translations
+- Modules can now shared
+- Better support for large screens
+- Added Eruda console
+
+## Note
+
+With the 1.6.1 update we're removing the option to download modules from the card. You'll have to open the module's readme to download the module.
+
+### Why?
+
+There is a reason why module developers providing a readme for their module, you should read it and then download it.
+
+## Highlights
+
+### New Description API editor
+
+Allows you preview description before you release it to MMRL!
+
+> Shows the new "No icon trick"
+
+![image](https://github.com/DerGoogler/MMRL/assets/54764558/df9ff8fa-3a09-4bb7-86a0-72932c6d4e9b)
+
+
 # 1.6.0 (Beta)
 
 - Complete redesign

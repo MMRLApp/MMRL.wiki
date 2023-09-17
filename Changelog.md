@@ -1,5 +1,28 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.6.3
+
+## Note
+
+- The update removes the option to disable the cover from any module
+- There maybe dark mode bugs, it hard to manage multiple themes
+- Comments on modules may be unavailable
+- ~Module install has been disabled due to the new KernelSU support~
+   - Only for KernelSU users 
+
+- Users are now able to copy the content of code boxes
+- Improved the updating date of modules
+- Fixed the module covers
+- Access MMRL in browser hides now the tabs 
+- Repos getting validated before going added
+- ~Added account creation for creator~
+  - ~Added profiles~
+- UI design changes and improvements
+- Reworked the way you view modules
+- Removed ability to disable module covers
+- Added KernelSU support
+- Modules can now configured
+
 # 1.6.2
 
 - Fixed Description API overflow

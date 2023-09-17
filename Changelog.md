@@ -2,14 +2,6 @@
 
 # 1.6.3
 
-## Note
-
-- The update removes the option to disable the cover from any module
-- There maybe dark mode bugs, it hard to manage multiple themes
-- Comments on modules may be unavailable
-- ~Module install has been disabled due to the new KernelSU support~
-   - Only for KernelSU users 
-
 - Users are now able to copy the content of code boxes
 - Improved the updating date of modules
 - Fixed the module covers
@@ -22,6 +14,14 @@
 - Removed ability to disable module covers
 - Added KernelSU support
 - Modules can now configured
+
+## Note
+
+- The update removes the option to disable the cover from any module
+- There maybe dark mode bugs, it hard to manage multiple themes
+- Comments on modules may be unavailable
+- ~Module install has been disabled due to the new KernelSU support~
+   - Only for KernelSU users 
 
 # 1.6.2
 

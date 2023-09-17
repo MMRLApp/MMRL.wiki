@@ -1,5 +1,11 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.6.4
+
+- Added filters in explore tab
+- Fixed DAPI preview crash
+- Other minor fixes
+
 # 1.6.3
 
 - Users are now able to copy the content of code boxes

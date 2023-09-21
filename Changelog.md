@@ -1,5 +1,23 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.6.5
+
+<img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e"/>
+
+Allowing installation with Magisk and KernelSU CLI and a new way to detect Magisk and KernelSU with the same logic. We've avoided the Shell method to prevent performance issues, creating subprocesses etc.
+
+- Performance improvements
+- Fixed [#33](https://github.com/DerGoogler/MMRL/issues/33). MMRL can handle now it's disable system
+- Fixed [#32](https://github.com/DerGoogler/MMRL/issues/32). MMRL doesn't detects the root manager via regex anymore instead it uses native call to determine which root solution is installed.
+- Started using new API (https://api.mmrl.dergoogler.com/mmar.json), other will result in a crash
+- KernelSU can now use the experimental local installer
+- Reworked filter dialog
+- Others
+
+## Notes
+
+If you get an crash while opening your local repositories, don't worry. Simply open settings from there and clear your local repositories.
+
 # 1.6.4
 
 - Added filters in explore tab

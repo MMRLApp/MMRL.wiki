@@ -1,5 +1,14 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.7.0
+
+Introduce **ModConf** the tool which can change MMRLs module system, allowing users with the know-how to change specific paths.
+
+- Introduced ModConf
+- Performance fixes
+- Splitting MMRL app into their architecture's 
+- Others
+
 # 1.6.5
 
 <img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e"/>

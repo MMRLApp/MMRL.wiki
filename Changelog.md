@@ -1,5 +1,12 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# v1.7.1
+
+- ModConf improvements
+- Added a About activity
+- Added a build date
+- "Last update" includes now hour and minutes
+
 # 1.7.0
 
 Introduce **ModConf** the tool which can change MMRLs module system, allowing users with the know-how to change specific paths.

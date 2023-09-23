@@ -1,5 +1,9 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+# 1.7.3
+
+*Nothing provided*
+
 # v1.7.1
 
 - ModConf improvements

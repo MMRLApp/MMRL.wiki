@@ -1,10 +1,28 @@
 <img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
 
+Check out the [releases](https://github.com/DerGoogler/MMRL/releases) page to stay up to date with MMRL
+
+# 1.7.4
+
+<h4><strong>IF YOU FACE A "We're it a brick", PLEASE OPEN SETTINGS AND DELETE YOUR LOCAL REPOS.</strong></h4>
+
+- **Initial explore installer ([MMRL Install Tools](https://github.com/Googlers-Repo/mmrl_install_tools) required)**
+- Added more filters to explore
+- Migrated to new Repo API, also dropping support for FoxMMM (AMM)
+- The installer should not deadlock anymore
+- Added a playground for configure page in modules
+
+## Notes
+
+- Filters for installed modules will come in future update.
+- **The explore installer may be unstable and varies by device or rom**
+- Avoid installing big modules such as `GCC` and `code-server`, it may crashes the app
+
 # 1.7.3
 
 *Nothing provided*
 
-# v1.7.1
+# 1.7.1
 
 - ModConf improvements
 - Added a About activity

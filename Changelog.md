@@ -1,6 +1,11 @@
-<img src="https://dergoogler.com/mmrl/assets/MMRL-Cover.png"/>
+<img src="https://mmrl.dergoogler.com/assets/MMRL-Cover.png"/>
 
 Check out the [releases](https://github.com/DerGoogler/MMRL/releases) page to stay up to date with MMRL
+
+# 1.7.6
+
+- Fixed a bug were the app is trying to grain monet colors on non-Android 12 roms
+- Some terminal improvements
 
 # 1.7.4
 

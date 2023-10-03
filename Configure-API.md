@@ -126,3 +126,20 @@
 {/* Don't do this, you'll risk an app crash */}
 <Markdown>Do not!</Markdown>
 ```
+
+## Markdown
+
+| Property    | Required | Types          |
+|-------------|----------|----------------|
+| `handler`   | Yes      | `function`     |
+| `children`  | Yes      | `ReactNode`    |
+
+**Example**
+
+```mdx
+<OnClick handler={openLink("https://github.com/Magisk-Modules-Alt-Repo/mkshrc/issues")}>
+  <ListItemButton>
+    <ListItemText primary="Report a issue" />
+  </ListItemButton>
+</OnClick>
+```

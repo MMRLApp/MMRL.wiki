@@ -2,7 +2,7 @@
 
 Check out the [releases](https://github.com/DerGoogler/MMRL/releases) page to stay up to date with MMRL
 
-# 1.7.6
+# 1.7.5
 
 - Fixed a bug were the app is trying to grain monet colors on non-Android 12 roms
 - Some terminal improvements

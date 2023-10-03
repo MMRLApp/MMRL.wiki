@@ -68,3 +68,61 @@
   <ListItemText primary="Default ROOTFS" />
 </ListItemDialogEditText>
 ```
+
+## Switch
+
+| Property       | Required                     | Types                 |
+|----------------|------------------------------|-----------------------|
+| `id`           | Yes                          | `string`              |
+| `defaultState` | Yes                          | `boolean` or `string` |
+| `scope`        | No (will fallback to `mmrl`) | `string`              |
+
+**Example**
+
+```mdx
+<Switch id="show_service_notify" defaultState={true} />
+```
+
+## ListItem
+
+- [MUI ListItem API](https://mui.com/material-ui/api/list-item/)
+
+**Example**
+
+```mdx
+<ListItem>
+  <ListItemText primary="Show service notification" />
+  <Switch id="show_service_notify" defaultState={true} />
+</ListItem>
+```
+
+## Box
+
+- [MUI Box API](https://mui.com/material-ui/api/box/)
+
+**Example**
+
+```mdx
+<Box sx={{m:1}}>
+  <DiscordWidget width="100%" token="..."/>
+</Box>
+```
+
+## Markdown
+
+| Property    | Required                     | Types                 |
+|-------------|------------------------------|-----------------------|
+| `fetch`     | No                           | `url`                 |
+| `children`  | Yes (no if `fetch` is used)  | `boolean` or `string` |
+
+**Example**
+
+```mdx
+{/* get text content from GitHub Wiki */}
+<Markdown fetch="https://raw.githubusercontent.com/wiki/DerGoogler/MMRL/Changelog.md"/>
+
+{/* or enter manully content */}
+<Markdown>{`If you config don't follow this syntax then your module gets hidden until it is fixed`}</Markdown>
+{/* Don't do this, you'll risk an app crash */}
+<Markdown>Do not!</Markdown>
+```

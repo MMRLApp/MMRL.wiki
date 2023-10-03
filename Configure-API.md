@@ -143,3 +143,35 @@
   </ListItemButton>
 </OnClick>
 ```
+
+
+
+## Tabs
+
+- [MUI Tab API](https://mui.com/material-ui/api/tab/)
+- [MUI TabContext API](https://mui.com/material-ui/api/tab-context/)
+- [MUI TabList API](https://mui.com/material-ui/api/tab-list/)
+- [MUI TabPanel API](https://mui.com/material-ui/api/tab-panel/)
+- [MUI Tabs API](https://mui.com/material-ui/api/tabs/)
+
+**Example**
+
+```mdx
+<TabContext value={tabValue}>
+    <AppBar position="sticky"  elevation={0}>     
+        <TabList onChange={handleTabChange()} indicatorColor="secondary" textColor="inherit" variant="fullWidth">
+            <Tab label="General" value="1" />
+            <Tab label="Changelog" value="2" />
+        </TabList>
+    </AppBar>
+    <TabPanel sx={{p:1}} value="1">
+        <Alert severity="info">
+            <AlertTitle>Still in development!</AlertTitle>
+            This configure screen is still in development, the api may change in future
+        </Alert>
+    </TabPanel>
+    <TabPanel sx={{p:1}} value="2">
+        <Markdown fetch="https://raw.githubusercontent.com/wiki/DerGoogler/MMRL/Changelog.md" />
+    </TabPanel>
+</TabContext>
+```

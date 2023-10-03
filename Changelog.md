@@ -7,7 +7,7 @@
 
 <h4><strong>IF YOU FACE A "We're it a brick", PLEASE OPEN SETTINGS AND DELETE YOUR LOCAL REPOS.</strong></h4>
 
-- **Initial explore installer ([MMRL Install Tools](https://github.com/Googlers-Repo/mmrl_install_tools) required)**
+- **Initial explore installer (<a module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</a> required)**
 - Added more filters to explore
 - Migrated to new Repo API, also dropping support for FoxMMM (AMM)
 - The installer should not deadlock anymore

@@ -127,7 +127,7 @@
 <Markdown>Do not!</Markdown>
 ```
 
-## Markdown
+## OnClick
 
 | Property    | Required | Types          |
 |-------------|----------|----------------|

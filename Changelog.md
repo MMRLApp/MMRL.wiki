@@ -4,6 +4,7 @@
 - ModConf changes/addings
 - Fixed 5 limit repos
 - Fixed addings duplicate repos
+- Added a share feature
 - Reworked filter system, also added new filters
 - Modules are listed as a full list now
 - Installed modules show now a update button if the explore version is higher

@@ -1,3 +1,200 @@
+# 1.8.5
+
+- Design changes
+- ModConf changes/addings
+- Fixed 5 limit repos
+- Fixed addings duplicate repos
+- Reworked filter system, also added new filters
+- Modules are listed as a full list now
+- Installed modules show now a update button if the explore version is higher
+- <a module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</a> are now required to install modules from explore and local
+- Fixed incorrect target API
+- Syntax highlighting has been re-enabled, but with dark background
+
+## Highlights of 1.8.5
+
+This version introduces a new way to develop config pages for your modules. The config pages using now JSX (React) as engine, which make more easier to manage states and much more.
+
+Here is a quick example how the config page of <a module="mmrl_install_tools" href="https://github.com/Googlers-
+Repo/mmrl_install_tools">MMRL Install Tools</a> looks like
+
+> To create a page you should follow <a module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</a> as example.
+
+```jsx
+import React from "react"
+import { Markdown, Page, Tabbar } from "@mmrl/ui"
+import { useNativeProperties, useNativeStorage } from "@mmrl/hooks"
+
+function GeneralTab(props) {
+  const [curl, setCurl] = useNativeProperties("persist.mmrlini.curl", "/system/usr/share/mmrl/bin/curl");
+  const [zip, setZip] = useNativeProperties("persist.mmrlini.zip", "/system/usr/share/mmrl/bin/zip");
+  const [unzip, setUnzip] = useNativeProperties("persist.mmrlini.unzip", "/system/bin/unzip");
+  const [installFolder, setInstallFolder] = useNativeProperties("persist.mmrlini.install_folder", "/data/local/tmp/<NAME>-<BRANCH>-moduled.zip");
+
+  return (
+    <Page sx={{ p: 0 }}>
+      <List subheader={<ListSubheader>Settings</ListSubheader>}>
+        <ListItemDialogEditText
+          onSuccess={(val) => {
+            if (val) setCurl(val);
+          }}
+          inputLabel="Path"
+          type="text"
+          title="Change curl bin path"
+          initialValue={curl}
+        >
+          <ListItemText primary="Change curl bin path" secondary={curl} />
+        </ListItemDialogEditText>
+        <ListItemDialogEditText
+          onSuccess={(val) => {
+            if (val) setZip(val);
+          }}
+          inputLabel="Path"
+          type="text"
+          title="Change zip bin path"
+          initialValue={zip}
+        >
+          <ListItemText primary="Change zip bin path" secondary={zip} />
+        </ListItemDialogEditText>
+        <ListItemDialogEditText
+          onSuccess={(val) => {
+            if (val) setUnzip(val);
+          }}
+          inputLabel="Path"
+          type="text"
+          title="Change unzip bin path"
+          initialValue={unzip}
+        >
+          <ListItemText primary="Change unzip bin path" secondary={unzip} />
+        </ListItemDialogEditText>
+        <ListItemDialogEditText
+          onSuccess={(val) => {
+            if (val) setInstallFolder(val);
+          }}
+          inputLabel="Path"
+          type="text"
+          title="Change install path"
+          description="Edit with care!"
+          initialValue={installFolder}
+        >
+          <ListItemText primary="Install folder/file" secondary={installFolder} />
+        </ListItemDialogEditText>
+      </List>
+
+      <List subheader={<ListSubheader>Config</ListSubheader>}>
+        <ListItem>
+          <ListItemText primary="Swipeable tabs" secondary="Enables swipe between tabs" />
+          <Switch checked={props.swipeable} onChange={(e) => props.setSwipeable(e.target.checked)} />
+        </ListItem>
+      </List>
+
+      <Divider />
+
+      <List subheader={<ListSubheader>Project</ListSubheader>}>
+        <ListItemButton onClick={() => window.open("https://github.com/DerGoogler/MMRL/issues")}>
+          <ListItemText primary="Report a issue" />
+        </ListItemButton>
+      </List>
+    </Page>
+  );
+}
+
+function TippsTab() {
+  const data = `# Enable Extended JSX Support
+
+Create this file in your module folder
+
+\`\`\`shell
+touch $MODID/system/usr/share/mmrl/config/$MODID/index.jsx
+\`\`\`
+
+## Simple counter
+
+\`\`\`jsx
+import React from 'react'
+ 
+function Counter() {
+  const [counter, setCounter] = React.useState(0);
+ 
+  //increase counter
+  const increase = () => {
+    setCounter(count => count + 1);
+  };
+ 
+  //decrease counter
+  const decrease = () => {
+    setCounter(count => count - 1);
+  };
+ 
+  //reset counter 
+  const reset = () =>{
+    setCounter(0)
+  }
+ 
+  return (
+    <div className="counter">
+      <h1>React Counter</h1>
+      <span className="counter__output">{counter}</span>
+      <div className="btn__container">
+        <button className="control__btn" onClick={increase}>+</button>
+        <button className="control__btn" onClick={decrease}>-</button>
+        <button className="reset" onClick={reset}>Reset</button>
+      </div>
+    </div>
+  );
+}
+
+export default Counter
+\`\`\`
+
+`;
+
+  return (
+    <Page sx={{ p: 1 }}>
+      <Markdown children={data} />
+    </Page>
+  );
+}
+
+function InstallToolsConfig() {
+  const [index, setIndex] = React.useState(0)
+  const [swipeable, setSwipeable] = useNativeStorage("mmrlini_swipeable", false)
+
+  const handlePreChange = (event) => {
+    if (event.index != this.state.index) {
+      setIndex(event.index)
+    }
+  };
+
+  const renderTabs = () => {
+    return [
+      {
+        content: <GeneralTab swipeable={swipeable} setSwipeable={setSwipeable} />,
+        tab: <Tabbar.Tab label='General' />
+      },
+      {
+        content: <TippsTab />,
+        tab: <Tabbar.Tab label='JSX Support' />
+      }
+    ];
+  }
+
+  return (
+    <Page>
+      <Tabbar
+        swipeable={swipeable}
+        position='auto'
+        index={index}
+        onPreChange={handlePreChange}
+        renderTabs={renderTabs}
+      />
+    </Page>
+  );
+}
+
+export default InstallToolsConfig;
+```
+
 # 1.7.5
 
 - Fixed a bug were the app is trying to grain monet colors on non-Android 12 roms

@@ -1,3 +1,73 @@
+# 1.9.5
+
+## Breaking changes
+
+Due to the `nativeProperties` system change you'll require a new way to gather properties.                    
+Use the following snippet to get your props
+
+```shell
+function getconf {
+  /system/bin/getprop "$1" "$2" | sed 's/^"\(.*\)"$/\1/'
+}
+``` 
+
+## Main
+
+- Design improvements
+- Screenshots are now bigger
+- Screenshots can now viewed in full screen
+- Added support for verified modules
+- Added support for modules to use their `update.json`
+- The module language are now displayed in the `About` tab
+- Modules display now their require of other modules
+- Low quality modules are now more hovered
+- <details style={{marginBottom: 0}}>
+    <summary>Added many new categories</summary>
+    
+    - `Magisk`
+    - `KernelSU`
+    - `Zygisk`
+    - `LSPosed`
+    - `Xposed`
+    - `Performance Optimization`
+    - `Battery Life`
+    - `Customization`
+    - `Audio Enhancements`
+    - `Security`
+    - `Camera Enhancements`
+    - `SystemUI Mods`
+    - `Tweaks and Hacks`
+    - `Modifications for Root Apps`
+    - `System Fonts and Emojis`
+    - `Miscellaneous`
+    - `ROM-Specific Modules`
+    - `Gamepad and Controller Support`
+    - `App Additions and Features`
+    - `Adblocking and Hosts Files`
+    - `Navigation Bar and Gesture Customization`
+    - `Advanced Audio Mods`
+    - `Custom Kernels`
+    - `Boot Animation`
+    - `Privacy Enhancements`
+    
+    </details>
+- The **verified** and **hidden** system are back
+- Updated strings
+- File choosing has been fixed
+- Couldn't exit Terminal has been fixed
+- Added two new filter
+- Some filter may not available in certain pages 
+
+## Configure
+
+- Cleaned up the source code
+- `useActivity` can now imported or required from `@mmrl/hooks`
+- `SuFile` is now available `import { read, write } from "@mmrl/sufile"`
+  - `SuFile` has also support for browsers
+- Some other removal of unused things
+
+> [Full API changes](https://github.com/DerGoogler/MMRL/pull/48)
+
 # 1.8.5
 
 - Design changes

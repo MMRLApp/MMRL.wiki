@@ -1,3 +1,9 @@
+# 1.9.6
+
+- Fixed monet theme ([#56](https://github.com/DerGoogler/MMRL/issues/56))
+- Fixed Module Configure ([#55](https://github.com/DerGoogler/MMRL/issues/55))
+- Some other improvements
+
 # 1.9.5
 
 ## Breaking changes

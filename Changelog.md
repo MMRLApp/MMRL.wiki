@@ -1,5 +1,7 @@
 # 1.9.6
 
+> Module Configure don't work or you get an error? Use `resetprop` to remove configured system properties, like `restprop --delete persist.mmrlini.curl`
+
 - Fixed monet theme ([#56](https://github.com/DerGoogler/MMRL/issues/56))
 - Fixed Module Configure ([#55](https://github.com/DerGoogler/MMRL/issues/55))
 - Some other improvements

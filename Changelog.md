@@ -1,3 +1,13 @@
+# 1.10.6
+
+- Added new functions to Module Configure ([YAML](https://www.npmjs.com/package/yaml) and [INI](https://www.npmjs.com/package/ini), use like [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
+- Reworked AboutActivity (shows now user- and group id)
+- Added accounts back. Read more at our [module page config](https://github.com/Googlers-Repo/json?tab=readme-ov-file#configure-your-module-page-in-mmrl).
+- Updated LibSU
+- Some parts from the `Shell` class can now used
+- Supporting now user change via KernelSU
+- Supporting now repoless update json
+
 # 1.9.6
 
 > Module Configure don't work or you get an error? Use `resetprop` to remove configured system properties, like `restprop --delete persist.mmrlini.curl`

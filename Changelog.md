@@ -1,3 +1,9 @@
+# 1.10.7
+
+- Improved Magisk detection
+- Updated API access point
+- Removed "Enable local install" from settings
+
 # 1.10.6
 
 - Added new functions to Module Configure ([YAML](https://www.npmjs.com/package/yaml) and [INI](https://www.npmjs.com/package/ini), use like [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))

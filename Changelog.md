@@ -1,3 +1,12 @@
+# 1.11.8
+
+- Added option to view images in a activity
+- ModConf may more affect the installer
+- ModConf has been resetted due new version
+- Improved feature to share your device information's (device specs, configured ModConf, app infos and installed modules)
+- Besides `minKernelSU` has been added
+- Added developer notes (<a href="https://github.com/Googlers-Repo/magisk?tab=readme-ov-file#configure-your-module-page-in-mmrl" noIcon>read more</a>)
+
 # 1.10.7
 
 - Improved Magisk detection

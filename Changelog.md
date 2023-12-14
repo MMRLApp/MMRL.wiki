@@ -23,7 +23,7 @@
 - Supporting now user change via KernelSU
 - Supporting now repoless update json
 
-<divider textAlign="left"># 1.9.6</h1></divider>
+<divider textAlign="left"><h1>1.9.6</h1></divider>
 
 > Module Configure don't work or you get an error? Use `resetprop` to remove configured system properties, like `restprop --delete persist.mmrlini.curl`
 

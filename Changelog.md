@@ -342,7 +342,7 @@ Introduce **ModConf** the tool which can change MMRLs module system, allowing us
 
 <divider textAlign="left"><h1>1.6.5</h1></divider>
 
-<img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e"/>
+<img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e" noOpen/>
 
 Allowing installation with Magisk and KernelSU CLI and a new way to detect Magisk and KernelSU with the same logic. We've avoided the Shell method to prevent performance issues, creating subprocesses etc.
 
@@ -419,7 +419,7 @@ Allows you preview description before you release it to MMRL!
 
 > Shows the new "No icon trick"
 
-![image](https://github.com/DerGoogler/MMRL/assets/54764558/df9ff8fa-3a09-4bb7-86a0-72932c6d4e9b)
+<img src="https://github.com/DerGoogler/MMRL/assets/54764558/df9ff8fa-3a09-4bb7-86a0-72932c6d4e9b"/>
 
 
 <divider textAlign="left"><h1>1.6.0 (Beta)</h1></divider>

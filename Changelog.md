@@ -1,4 +1,4 @@
-# 1.11.8
+<divider textAlign="left"><h1>1.11.8</h1></divider>
 
 - Added option to view images in a activity
 - ModConf may more affect the installer
@@ -7,13 +7,13 @@
 - Besides `minKernelSU` has been added
 - Added developer notes (<a href="https://github.com/Googlers-Repo/magisk?tab=readme-ov-file#configure-your-module-page-in-mmrl" noIcon>read more</a>)
 
-# 1.10.7
+<divider textAlign="left"><h1>1.10.7</h1></divider>
 
 - Improved Magisk detection
 - Updated API access point
 - Removed "Enable local install" from settings
 
-# 1.10.6
+<divider textAlign="left"><h1>1.10.6</h1></divider>
 
 - Added new functions to Module Configure ([YAML](https://www.npmjs.com/package/yaml) and [INI](https://www.npmjs.com/package/ini), use like [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
 - Reworked AboutActivity (shows now user- and group id)
@@ -23,7 +23,7 @@
 - Supporting now user change via KernelSU
 - Supporting now repoless update json
 
-# 1.9.6
+<divider textAlign="left"># 1.9.6</h1></divider>
 
 > Module Configure don't work or you get an error? Use `resetprop` to remove configured system properties, like `restprop --delete persist.mmrlini.curl`
 
@@ -31,7 +31,7 @@
 - Fixed Module Configure ([#55](https://github.com/DerGoogler/MMRL/issues/55))
 - Some other improvements
 
-# 1.9.5
+<divider textAlign="left"><h1>1.9.5</h1></divider>
 
 ## Breaking changes
 
@@ -101,7 +101,7 @@ function getconf {
 
 > [Full API changes](https://github.com/DerGoogler/MMRL/pull/48)
 
-# 1.8.5
+<divider textAlign="left"><h1>1.8.5</h1></divider>
 
 - Design changes
 - ModConf changes/addings
@@ -299,12 +299,12 @@ function InstallToolsConfig() {
 export default InstallToolsConfig;
 ```
 
-# 1.7.5
+<divider textAlign="left"><h1>1.7.5</h1></divider>
 
 - Fixed a bug were the app is trying to grain monet colors on non-Android 12 roms
 - Some terminal improvements
 
-# 1.7.4
+<divider textAlign="left"><h1>1.7.4</h1></divider>
 
 <h4><strong>IF YOU FACE A "We're it a brick", PLEASE OPEN SETTINGS AND DELETE YOUR LOCAL REPOS.</strong></h4>
 
@@ -320,18 +320,18 @@ export default InstallToolsConfig;
 - **The explore installer may be unstable and varies by device or rom**
 - Avoid installing big modules such as `GCC` and `code-server`, it may crashes the app
 
-# 1.7.3
+<divider textAlign="left"><h1>1.7.3</h1></divider>
 
 *Nothing provided*
 
-# 1.7.1
+<divider textAlign="left"><h1>1.7.1</h1></divider>
 
 - ModConf improvements
 - Added a About activity
 - Added a build date
 - "Last update" includes now hour and minutes
 
-# 1.7.0
+<divider textAlign="left"><h1>1.7.0</h1></divider>
 
 Introduce **ModConf** the tool which can change MMRLs module system, allowing users with the know-how to change specific paths.
 
@@ -340,7 +340,7 @@ Introduce **ModConf** the tool which can change MMRLs module system, allowing us
 - Splitting MMRL app into their architecture's 
 - Others
 
-# 1.6.5
+<divider textAlign="left"><h1>1.6.5</h1></divider>
 
 <img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e"/>
 
@@ -358,13 +358,13 @@ Allowing installation with Magisk and KernelSU CLI and a new way to detect Magis
 
 If you get an crash while opening your local repositories, don't worry. Simply open settings from there and clear your local repositories.
 
-# 1.6.4
+<divider textAlign="left"><h1>1.6.4</h1></divider>
 
 - Added filters in explore tab
 - Fixed DAPI preview crash
 - Other minor fixes
 
-# 1.6.3
+<divider textAlign="left"><h1>1.6.3</h1></divider>
 
 - Users are now able to copy the content of code boxes
 - Improved the updating date of modules
@@ -387,13 +387,13 @@ If you get an crash while opening your local repositories, don't worry. Simply o
 - ~Module install has been disabled due to the new KernelSU support~
    - Only for KernelSU users 
 
-# 1.6.2
+<divider textAlign="left"><h1>1.6.2</divider>
 
 - Fixed Description API overflow
 - Added a check for low quality modules
 - Some D-API improvements
 
-# 1.6.1
+<divider textAlign="left"><h1>1.6.1</h1></divider>
 
 - Added comments to modules (can also disabled via your `module.prop` file)
 - Added an Activity to view the module specs
@@ -422,7 +422,7 @@ Allows you preview description before you release it to MMRL!
 ![image](https://github.com/DerGoogler/MMRL/assets/54764558/df9ff8fa-3a09-4bb7-86a0-72932c6d4e9b)
 
 
-# 1.6.0 (Beta)
+<divider textAlign="left"><h1>1.6.0 (Beta)</h1></divider>
 
 - Complete redesign
 - Intoduce custom repos
@@ -433,7 +433,7 @@ Allows you preview description before you release it to MMRL!
 - Improved dark mode
 - Improved search
 
-# 1.4.1
+<divider textAlign="left"><h1>1.4.1</h1></divider>
 
 - Fix white statusbar
 - Design improvements

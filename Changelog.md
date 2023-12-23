@@ -1,3 +1,14 @@
+<divider textAlign="left"><h1>1.12.8</h1></divider>
+
+- Added many new imports to Module Configure
+  - `@mmrl/os`
+  - `@mmrl/terminal`
+  - `@mmrl/buildconfig`
+  - `@mmrl/os`
+- Profile page shows now followers
+- You can now configure the toolbar yourself in Module Configure (<a href="https://github.com/DerGoogler/MMRL/pull/92" noIcon>#93</a>)
+- Other improvements
+
 <divider textAlign="left"><h1>1.11.8</h1></divider>
 
 - Added option to view images in a activity

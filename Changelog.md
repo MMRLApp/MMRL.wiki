@@ -1,3 +1,10 @@
+<divider textAlign="left"><h1>1.13.8</h1></divider>
+
+- Added [APatch](https://github.com/bmax121/APatch) support (beta)
+- Logo in ModConf are now PNGs
+- Fixed fab is shown when <a module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</a> isn't installed
+- Some other bug fixes
+
 <divider textAlign="left"><h1>1.12.8</h1></divider>
 
 - Added many new imports to Module Configure
@@ -6,7 +13,7 @@
   - `@mmrl/buildconfig`
   - `@mmrl/os`
 - Profile page shows now followers
-- You can now configure the toolbar yourself in Module Configure (<a href="https://github.com/DerGoogler/MMRL/pull/92" noIcon>#93</a>)
+- You can now configure the toolbar yourself in Module Configure (<a href="https://github.com/DerGoogler/MMRL/pull/92" noIcon>\#93</a>)
 - Other improvements
 
 <divider textAlign="left"><h1>1.11.8</h1></divider>

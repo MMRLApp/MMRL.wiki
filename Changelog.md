@@ -1,3 +1,7 @@
+<divider textAlign="left"><h1>1.13.9</h1></divider>
+
+- Removed clear text traffic
+
 <divider textAlign="left"><h1>1.13.8</h1></divider>
 
 - Added [APatch](https://github.com/bmax121/APatch) support (beta)

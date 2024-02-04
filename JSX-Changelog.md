@@ -71,7 +71,7 @@ function PromoBanner() {
               textDecoration: "none",
             }}
           >
-            MMRL
+            Magisk Module Repo Loader
           </Typography>
         </Box>
 

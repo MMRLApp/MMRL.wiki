@@ -1,3 +1,41 @@
+<divider textAlign="left"><h1>2.13.9</h1></divider>
+
+- Testing new repo format
+- Due to the lack of usage of the FoxMMM properties we'll stop supporting these properties
+- Discontinuing `mmrl.json`
+- Added versions
+- Added install confirm
+- All modules can now sorted by date
+- _Added terminal ext_
+- Better module update handling
+- Added chinese support by @2926295173 
+- Re-worked module cards
+- Improved search
+- Added Module Configure docs
+- Removed selectable themes
+- Improved design
+- **ModConf** is now **ModFS** and **Module Configure** is now **ModConf**
+  - **ModFS** will be saved in `/data/adb/mmrl/modfs.<version>.json`
+- Added window insets, status bar and navigation bar won't cut them off anymore
+- Possible splash screen crash fixed
+
+## Another important notes
+
+- You may encounter lags while loading IzzySoft's repo
+
+## ModConf breaking changes
+
+### Page component
+
+In the page component the `backgroundStyle` attr has been changed
+
+```jsx
+// before
+<Page backgroundStyle="#000">
+{/* after */}
+<Page backgroundStyle={{ backgroundColor: "#000" }}>
+```
+
 <divider textAlign="left"><h1>1.13.9</h1></divider>
 
 - Removed clear text traffic

@@ -1,3 +1,136 @@
+<divider textAlign="left"><h1>2.14.10</h1></divider>
+
+- Improved design
+- Installer handles better the error code
+- ModConf improvements
+- ModConf fully supports now `SuFile`, `Shell`, `BuildConfig` and more
+- ModConf Playground paths can be more customized
+- Fixed `BottomToolbar` that was drawing behind the navbar
+
+<divider textAlign="left"><h2>ModConf</h2></divider>
+
+There are many new things for ModConf ;)
+
+<divider textAlign="left"><h3>Breaking changes</h3></divider>
+
+This update may break some modules..
+
+<details>
+  <summary>Removed globals</summary>
+
+- `List`
+- `ListItem`
+- `ListItemButton`
+- `ListItemText`
+- `ListSubheader`
+- `ListItemDialogEditText`
+- `Switch`
+- `Divider`
+
+</details>
+
+<details>
+  <summary>Removed libraries</summary>
+
+- `@mmrl/buildconfig` (now a global)
+- `@mmrl/sufile` (now a global)
+- `@mmrl/os` (now a global)
+- `@mmrl/shell` (now a global)
+
+</details>
+
+<divider textAlign="left"><h3>`ConfigProvider`</h3></divider>
+
+Store your configurations easily with `ConfigProvider` and access the stored config with `useConfig`
+
+<details>
+  <summary>Expand sample</summary>
+
+```jsx
+import React from "react";
+import { Page, Toolbar } from "@mmrl/ui";
+import { useConfig } from "@mmrl/hooks";
+
+import { ConfigProvider } from "@mmrl/providers";
+
+function App() {
+  const [config, setConfig, overrideConfig] = useConfig()
+
+  const getCurl = () => {
+    return config.curl
+  }
+
+  const setCurl = () => {
+    return setConfig("curl", "path")
+  }
+
+  const override = () => {
+    overrideConfig({
+      // ...
+    })
+  }
+
+  const renderToolbar = () => {
+    return (
+      <Toolbar modifier="noshadow">
+        <Toolbar.Center>Sample</Toolbar.Center>
+      </Toolbar>
+    );
+  };
+
+  return (
+    <ConfigProvider loadFromFile={modpath("config.json")} initialConfig={{
+      node: "Empty"
+    }} loader="json">
+      <Page renderToolbar={renderToolbar}>
+        {config.node}
+      </Page>
+    </ConfigProvider>
+  );
+}
+
+export default App;
+```
+</details>
+
+
+<divider textAlign="left"><h3>Natives</h3></divider>
+
+More native methods are available!
+
+<details>
+  <summary>Expand list</summary>
+
+- `Shell`
+- `SuFile`
+- `os`
+- `view`
+- `Build`
+- `BuildConfig`
+- `DOMParser`
+- `Document`
+- `Event`
+- `FileReader`
+- `Blob`
+- `Element`
+- `Reponse`
+- `NamedNodeMap`
+
+</details>
+
+<divider textAlign="left"><h3>New hooks</h3></divider>
+
+This update also brings new hooks
+
+<details>
+  <summary>Expand list</summary>
+
+- [`useConfirm`](https://www.npmjs.com/package/material-ui-confirm)
+- `useConfig`
+- `useModFS`
+
+</details>
+
 <divider textAlign="left"><h1>2.13.9</h1></divider>
 
 - Testing new repo format

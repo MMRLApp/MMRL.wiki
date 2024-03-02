@@ -46,7 +46,7 @@ Store your configurations easily with `ConfigProvider` and access the stored con
 <details>
   <summary>Expand sample</summary>
 
-```jsx
+```js
 import React from "react";
 import { Page, Toolbar } from "@mmrl/ui";
 import { useConfig } from "@mmrl/hooks";

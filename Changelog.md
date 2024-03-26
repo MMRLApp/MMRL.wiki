@@ -9,6 +9,11 @@
 - Fixed the bug of latest version in module pages
 - ModConf has now blacklisted functions
 - ModConf handles now better errors
+- ```properties
+  # now your local modules can have covers too
+  cover=<CONFCWD>/assets/logcat.png
+  ```
+
 
 <divider textAlign="left"><h2>ModConf</h2></divider>
 
@@ -16,8 +21,10 @@
 - SuFile supports now `.getPath()`
 - `<CodeBlock/>` has been added, so you can renader easily your code samples
 - `default-composer` is now available as an import
--  
-
+- ```jsx
+  // image can now load small images
+  <Image src="<ADB>/mmrl/assets/img.png" />
+  ```
 
 <divider textAlign="left"><h1>2.14.10</h1></divider>
 

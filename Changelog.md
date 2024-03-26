@@ -1,3 +1,24 @@
+<divider textAlign="left"><h1>2.15.10</h1></divider>
+
+- Updated dependencies
+- Updated GMR submission link
+- The new badge will be available under https://mmrl.dergoogler.com/assets/MMRL-Badge.svg
+- Added a form to create a `track.json`. You can submit it to any repo that uses the MRepo or GR Fork repo format
+- Added donation button in module pages
+- Fixed a bug where "No connection" shows in local modules
+- Fixed the bug of latest version in module pages
+- ModConf has now blacklisted functions
+- ModConf handles now better errors
+
+<divider textAlign="left"><h2>ModConf</h2></divider>
+
+- Added <a href="https://github.com/DerGoogler/MMRL/tree/master/docs/ModConf/hoc" noIcon>High Order Components</a> (HOC)
+- SuFile supports now `.getPath()`
+- `<CodeBlock/>` has been added, so you can renader easily your code samples
+- `default-composer` is now available as an import
+-  
+
+
 <divider textAlign="left"><h1>2.14.10</h1></divider>
 
 - Improved design

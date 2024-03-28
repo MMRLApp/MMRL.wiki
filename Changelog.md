@@ -1,3 +1,10 @@
+<divider textAlign="left"><h1>2.15.11</h1></divider>
+
+- Added Logcat activity
+- Added update icon to updated local module cards
+- Fixed install error where the installer returns exit code `500`
+- Fixed installer wrong bottom window insets
+
 <divider textAlign="left"><h1>2.15.10</h1></divider>
 
 > [!NOTE]

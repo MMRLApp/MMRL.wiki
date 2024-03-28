@@ -10,7 +10,7 @@
 > [!NOTE]
 > Google Play as reported that a native library named `libGLESv2_adreno.so` causes the app to crash.
 > Unfortunately we can't do anything to fix this issue. To prevent this you'll need enough memory to prevent memory allocations. Sometimes they abort() if they fail required memory allocations.      
-> <img src="https://github.com/DerGoogler/MMRL/assets/54764558/992d5558-51a1-4148-9cb2-19cd0d7dc588" width="50%" noOpen/>
+> <img src="https://github.com/DerGoogler/MMRL/assets/54764558/992d5558-51a1-4148-9cb2-19cd0d7dc588" width="50%" />
 
 - Updated dependencies
 - Updated GMR submission link

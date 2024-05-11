@@ -1,3 +1,8 @@
+<divider textAlign="left"><h1>2.15.12</h1></divider>
+
+- Fixed Magisk detection
+- Updated dependencies
+
 <divider textAlign="left"><h1>2.15.11</h1></divider>
 
 - Added Logcat activity

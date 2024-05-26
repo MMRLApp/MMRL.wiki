@@ -1,5 +1,7 @@
 <divider textAlign="left"><h1>2.16.13</h1></divider>
 
+> Starting with this release you'll require <a module="mmrl" href="https://github.com/DerGoogler/MMRL-CLI">MMRL-CLI</a> to use the installer or you use our provided [workarounds](https://github.com/DerGoogler/MMRL/blob/master/docs/ModFS.md#workarounds)
+
 - Moved installer elements to top in ModFS
 - Removed app splitting
 - Updated error code

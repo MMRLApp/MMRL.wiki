@@ -1,3 +1,21 @@
+<divider textAlign="left"><h1>2.16.13</h1></divider>
+
+- Moved installer elements to top in ModFS
+- Removed app splitting
+- Updated error code
+- Updated dependencies
+- Fixed [Useless regular-expression character escape (#171)](https://github.com/DerGoogler/MMRL/issues/171)
+- Fixed [Incorrect suffix check (#172)](https://github.com/DerGoogler/MMRL/issues/172)
+- Fixed links that have forced font-face
+- Fixed blur having soft corners
+- Added option to view the changelog from an version item
+- Improved terminal error handling
+- Introducing hardcoded antifeatures (even for local modules)
+  - [Removal request form](https://github.com/DerGoogler/MMRL/issues/new?assignees=&labels=&projects=&template=mbl.yml&title=%5BMBL%5D%3A+) if your module have been blacklisted
+- Blacklisted `<iframe/>`
+
+
+
 <divider textAlign="left"><h1>2.15.12</h1></divider>
 
 - Fixed Magisk detection

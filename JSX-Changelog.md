@@ -82,7 +82,7 @@ function PromoBanner() {
           }} 
           variant="body1" 
         > 
-          The only high customizable root module manager. Always check our <Anchor href="https://github.com/DerGoogler/MMRL/releases">releases</Anchor>. Install <Anchor module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</Anchor> to gain access to the explore install 
+          The only high customizable root module manager. Always check our <Anchor href="https://github.com/DerGoogler/MMRL/releases">releases</Anchor>. Install <Anchor module="mmrl" href="https://github.com/DerGoogler/MMRL-CLI">MMRL-CLI</Anchor> to gain access to the explore install 
         </Typography> 
       </Box> 
     </Paper> 

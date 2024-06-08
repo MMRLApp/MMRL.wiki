@@ -1,3 +1,14 @@
+<divider textAlign="left"><h1>2.17.14</h1></divider>
+
+- Removed `$ZIPFILE`, `$ZIPFILES`, `$URL` and `$URLS` from installer environment
+- Removed new version popup
+- Fixed Anti-Features not showing in module pages
+- Improved PicturePreviewActivity
+- Added Brazil as language by <a href="https://github.com/Vaz15k">Vaz15k</a>
+- Added support for multiple module install (local only)
+- Added favicons
+- Updated blacklist
+
 <divider textAlign="left"><h1>2.16.13</h1></divider>
 
 > Starting with this release you'll require <a module="mmrl" href="https://github.com/DerGoogler/MMRL-CLI/releases">MMRL-CLI</a> to use the installer or you use our provided [workarounds](https://github.com/DerGoogler/MMRL/blob/master/docs/ModFS.md#workarounds)

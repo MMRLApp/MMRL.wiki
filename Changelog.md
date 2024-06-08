@@ -1,4 +1,4 @@
-<divider textAlign="left"><h1>2.17.14</h1></divider>
+<divider textAlign="left"><h1>2.17.15</h1></divider>
 
 - Removed `$ZIPFILE`, `$ZIPFILES`, `$URL` and `$URLS` from installer environment
 - Removed new version popup

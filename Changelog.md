@@ -1,3 +1,8 @@
+<divider textAlign="left"><h1>2.17.16</h1></divider>
+
+- Fixed Anti-Features always displaying
+- Fixed installer not opens when picked a single file
+
 <divider textAlign="left"><h1>2.17.15</h1></divider>
 
 - Removed `$ZIPFILE`, `$ZIPFILES`, `$URL` and `$URLS` from installer environment

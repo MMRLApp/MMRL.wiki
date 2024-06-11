@@ -1,3 +1,17 @@
+<!--
+<divider textAlign="left"><h1>2.18.16</h1></divider>
+
+This update comes with a brand new installer terminal and the release of the internal terminal API
+
+Read more about Installer V2 [here](https://github.com/DerGoogler/MMRL/blob/master/docs/Installer/README.md)
+
+- New installer terminal
+- Added word wrap to the terminal
+- Added line numbers to the terminal
+
+
+-->
+
 <divider textAlign="left"><h1>2.17.16</h1></divider>
 
 - Fixed Anti-Features always displaying

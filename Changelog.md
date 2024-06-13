@@ -7,7 +7,7 @@ Read more about Installer V2 [here](https://github.com/DerGoogler/MMRL/blob/mast
 
 Also ModConf received a breaking change this affects `Terminal`. This function has neen migrated to a `Native`-class extend. You can now implant the `Chooser` class to let user choose files like `pif.json` to import a new spoof.
 
-> This update will break MMRL Install Tools and MMRL Install Tools receive the last update.
+> This update will break MMRL Install Tools and will no longer receive updates.
 
 <divider textAlign="left"><h2>What's new?</h2></divider>
 

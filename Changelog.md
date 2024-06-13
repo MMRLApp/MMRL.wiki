@@ -1,5 +1,5 @@
 <!--
-<divider textAlign="left"><h1>2.18.16</h1></divider>
+<divider textAlign="left"><h1>2.18.17</h1></divider>
 
 This update comes with a brand new installer terminal and the release of the internal terminal API
 

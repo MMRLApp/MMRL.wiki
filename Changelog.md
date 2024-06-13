@@ -5,9 +5,20 @@ This update comes with a brand new installer terminal and the release of the int
 
 Read more about Installer V2 [here](https://github.com/DerGoogler/MMRL/blob/master/docs/Installer/README.md)
 
+Also ModConf received a breaking change this affects `Terminal`. This function has neen migrated to a `Native`-class extend. You can now implant the `Chooser` class to let user choose files like `pif.json` to import a new spoof.
+
+> This update will break MMRL Install Tools and MMRL Install Tools receive the last update.
+
+<divider textAlign="left"><h2>What's new?</h2></divider>
+
 - New installer terminal
 - Added word wrap to the terminal
 - Added line numbers to the terminal
+- Fixed a problem where the screenshots aren't scrollable
+- Download and install button has been combined together to save space
+
+
+
 
 
 -->

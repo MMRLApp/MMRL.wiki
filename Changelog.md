@@ -1,4 +1,14 @@
-<!--
+<divider textAlign="left"><h1>2.19.17</h1></divider>
+
+- Improved ModConf (require)
+- Added `XMLSerializer` to ModConf
+- Initial release to F-Droid
+- Added a search bar to ModFS
+- Added `path` to ModConf
+- Fixed a bug where screenshots were incorrectly visible
+
+[Read more 🔗](https://dergoogler.com/mmrl-v2-19-17-enhanced-modconf-f-droid-debut-and-more)
+
 <divider textAlign="left"><h1>2.18.17</h1></divider>
 
 This update comes with a brand new installer terminal and the release of the internal terminal API
@@ -16,12 +26,6 @@ Also ModConf received a breaking change this affects `Terminal`. This function h
 - Added line numbers to the terminal
 - Fixed a problem where the screenshots aren't scrollable
 - Download and install button has been combined together to save space
-
-
-
-
-
--->
 
 <divider textAlign="left"><h1>2.17.16</h1></divider>
 

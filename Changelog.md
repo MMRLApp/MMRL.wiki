@@ -1,3 +1,10 @@
+<divider textAlign="left"><h1>2.19.18</h1></divider>
+
+- Add support for new repo format
+- Made `DOMParser` and `XMLSerializer` accessible
+
+[Read more 🔗](https://dergoogler.com/mmrl-version-2-19-18-new-repo-format-and-enhanced-xml-support)
+
 <divider textAlign="left"><h1>2.19.17</h1></divider>
 
 - Improved ModConf (require)

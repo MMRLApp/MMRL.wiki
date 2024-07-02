@@ -2,11 +2,18 @@
 
 <divider textAlign="left"><h1>2.20.18</h1></divider>
 
-- Fixed local install icon color 
-- Fixed repo enable/disable switches
 - Handle old format better
 - Magisk Modules Alt Repo has been added to a default repo
-- 
+- Fixed local install icon color 
+- Fixed repo enable/disable switches
+- Fixed `flatlist-react` for a not correct export
+  - ```js
+    // Workaround for older versions
+    const FlatList = BuildConfig.VERSION_CODE > 21918 ? require("flatlist-react") : require("flatlist-react").default;
+    ```
+- Added back `minApi` and `maxApi`
+- Added module file size
+- Improved search
 
 -->
 

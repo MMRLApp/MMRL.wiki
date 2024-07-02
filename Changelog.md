@@ -13,6 +13,7 @@
     ```
 - Added back `minApi` and `maxApi`
 - Added module file size
+- Added partial GFM Alert support
 - Improved search
 
 -->

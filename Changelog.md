@@ -5,10 +5,12 @@
 - Fixed local install icon color 
 - Fixed repo enable/disable switches
 - Fixed `flatlist-react` for a not correct export
-  - ```js
-    // Workaround for older versions
-    const FlatList = BuildConfig.VERSION_CODE > 22019 ? require("flatlist-react") : require("flatlist-react").default;
-    ```
+
+```js
+// Workaround for older versions
+const FlatList = BuildConfig.VERSION_CODE > 22020 ? require("flatlist-react") : require("flatlist-react").default;
+```
+
 - Added back `minApi` and `maxApi`
 - Added module file size
 - Added partial GFM Alert support

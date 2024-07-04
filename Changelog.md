@@ -1,6 +1,4 @@
-<!-- 
-
-<divider textAlign="left"><h1>2.20.18</h1></divider>
+<divider textAlign="left"><h1>2.20.19</h1></divider>
 
 - Handle old format better
 - Magisk Modules Alt Repo has been added to a default repo
@@ -15,8 +13,6 @@
 - Added module file size
 - Added partial GFM Alert support
 - Improved search
-
--->
 
 <divider textAlign="left"><h1>2.19.18</h1></divider>
 

@@ -7,7 +7,7 @@
 - Fixed `flatlist-react` for a not correct export
   - ```js
     // Workaround for older versions
-    const FlatList = BuildConfig.VERSION_CODE > 21918 ? require("flatlist-react") : require("flatlist-react").default;
+    const FlatList = BuildConfig.VERSION_CODE > 22019 ? require("flatlist-react") : require("flatlist-react").default;
     ```
 - Added back `minApi` and `maxApi`
 - Added module file size

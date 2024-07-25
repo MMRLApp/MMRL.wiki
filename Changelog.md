@@ -1,3 +1,20 @@
+<divider textAlign="left"><h1>2.20.21</h1></divider>
+
+- Added a error handle for actions outside activities. Does not affects modules and their configs. Does not catches theme errors.
+- Updated languages
+- Added Azerbaijani by <a href="https://github.com/RashadGasimli" noIcon>@RashadGasimli</a>. When selecting this language you may encounter that other languages have no names
+- Fixed `'value' is not a string` (<a href="https://github.com/DerGoogler/MMRL/issues/202" noIcon>#202</a>)
+- Fixed that images having white background
+- `window.open` has been updated please read the [docs](https://github.com/DerGoogler/MMRL/blob/master/docs/ModConf/functions/Window.md) to prevent unexpected error.
+
+<!--
+
+<divider textAlign="left"><h1>2.20.20</h1></divider>
+
+- Forgot to write a log????
+
+-->
+
 <divider textAlign="left"><h1>2.20.19</h1></divider>
 
 - Handle old format better

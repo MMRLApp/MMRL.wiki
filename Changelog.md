@@ -1,3 +1,11 @@
+<!--
+<divider textAlign="left"><h1>TARGET</h1></divider>
+
+- Updated dependencies
+- Fixed that volume slider is visible while choosing options inside the terminal
+
+-->
+
 <divider textAlign="left"><h1>2.20.21</h1></divider>
 
 - Added a error handle for actions outside activities. Does not affects modules and their configs. Does not catches theme errors.

@@ -3,6 +3,9 @@
 
 - Updated dependencies
 - Fixed that volume slider is visible while choosing options inside the terminal
+- Improved installer
+- Improved repo addition
+- ModFS is now available in ModConf
 
 -->
 

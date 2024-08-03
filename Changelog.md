@@ -1,11 +1,23 @@
 <!--
 <divider textAlign="left"><h1>TARGET</h1></divider>
 
+This update introduces ModConf Standalone where developers can build third-party ModConf's for other modules :)
+
+- Introduce ModConf Standalone
 - Updated dependencies
 - Fixed that volume slider is visible while choosing options inside the terminal
 - Improved installer
 - Improved repo addition
 - ModFS is now available in ModConf
+- Performance improvements
+- Module developers can now print images in their install scripts (beta)
+- Shell has been migrated to Shell v2. Read more [here](https://github.com/DerGoogler/MMRL/blob/master/docs/ModConf/functions/Shell.md)
+- `new Terminal(...)` does not require `Terminal.onExit` any more
+- `SuZip` has been added to ModConf, a class to read zip files
+- Improved the way repo urls are getting added
+- Improved search
+- Added module notes where module developers can add a note above the module description to inform the users about install instructions or something else
+- 
 
 -->
 

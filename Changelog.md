@@ -9,6 +9,7 @@ This update introduces ModConf Standalone where developers can build third-party
 - Improved installer
 - Improved repo addition
 - ModFS is now available in ModConf
+- ModFS system improvements
 - Performance improvements
 - Module developers can now print images in their install scripts (beta)
 - Shell has been migrated to Shell v2. Read more [here](https://github.com/DerGoogler/MMRL/blob/master/docs/ModConf/functions/Shell.md)
@@ -17,7 +18,8 @@ This update introduces ModConf Standalone where developers can build third-party
 - Improved the way repo urls are getting added
 - Improved search
 - Added module notes where module developers can add a note above the module description to inform the users about install instructions or something else
-- 
+- Fixed some text typos
+
 
 -->
 

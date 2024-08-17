@@ -19,6 +19,7 @@ This update introduces ModConf Standalone where developers can build third-party
 - Improved search
 - Added module notes where module developers can add a note above the module description to inform the users about install instructions or something else
 - Fixed some text typos
+- Fixed the issue with the keyboard are overdraw elements
 
 
 -->

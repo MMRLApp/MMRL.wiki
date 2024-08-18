@@ -20,6 +20,7 @@ This update introduces ModConf Standalone where developers can build third-party
 - Added module notes where module developers can add a note above the module description to inform the users about install instructions or something else
 - Fixed some text typos
 - Fixed the issue with the keyboard are overdraw elements
+- Dropping the requirement of an external module like MMRL-CLI or MMRL Install Tools. MMRL can now download the modules itself
 
 
 -->

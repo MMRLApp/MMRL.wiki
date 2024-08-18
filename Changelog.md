@@ -1,5 +1,5 @@
 <!--
-<divider textAlign="left"><h1>2.21.22</h1></divider>
+<divider textAlign="left"><h1>3.22.23</h1></divider>
 
 This update introduces ModConf Standalone where developers can build third-party ModConf's for other modules :)
 

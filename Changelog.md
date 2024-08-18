@@ -21,7 +21,7 @@ This update introduces ModConf Standalone where developers can build third-party
 - Fixed some text typos
 - Fixed the issue with the keyboard are overdraw elements
 - Dropping the requirement of an external module like MMRL-CLI or MMRL Install Tools. MMRL can now download the modules itself
-
+- `SuFile` doesn't have access to apk specific path like `/data/data/com.whatsapp`. We want to ensure that the app and ModConf is used in the right way.
 
 -->
 

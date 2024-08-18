@@ -1,7 +1,8 @@
-<!--
 <divider textAlign="left"><h1>3.22.23</h1></divider>
 
-This update introduces ModConf Standalone where developers can build third-party ModConf's for other modules :)
+With this update we introducing ModConf Standalone and also... DROPPING... the module requirement to install other modules! Also includes security, privacy and general improvements.
+
+This update introduces ModConf Standalone where developers can build third-party ModConf's for other modules. 
 
 - Introduce ModConf Standalone
 - Updated dependencies
@@ -23,8 +24,6 @@ This update introduces ModConf Standalone where developers can build third-party
 - Dropping the requirement of an external module like MMRL-CLI or MMRL Install Tools. MMRL can now download the modules itself
 - `SuFile` doesn't have access to apk specific anymore. Paths like `/data/data/com.whatsapp`. We want to ensure that the app and ModConf is used in the right way.
 - Unfortunately the multi module option get removed in this update. The multi module was handled by MMRL-CLI.
-
--->
 
 <divider textAlign="left"><h1>2.20.21</h1></divider>
 

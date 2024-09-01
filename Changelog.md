@@ -1,3 +1,30 @@
+<!-- 
+
+<divider textAlign="left"><h1>3.23.25</h1></divider>
+
+In this update the settings system has been reworked. Some settings require a app restart.
+
+- Added a landing page for browsers
+- Added **Japanese** by [@reindex-ot](https://github.com/reindex-ot)
+- Added more robust logging
+- Added Telegram channel to the side menu
+- Side menu has now proper width for devices
+- `SuFile`'s restricted paths can now be extended
+- Fixed startup background color
+- Fix some typos
+- Fix startup crashes (hopefully)
+- Fixed a React safety issue
+- Fixed changelog
+- `include(...)` is now deprecated. Please use `require(...)`
+- `usehooks-ts` is now available in ModConf (except for `useScript`, `useLocalStorage`, `useSessionStorage`, `useDarkMode` and `useDocumentTitle`)
+- Installer terminal now keeps the screen on
+- Explore modules show now from where the modules comes
+- MMRL's Anti-Features a now fetch based for more security
+- Improved search
+
+-->
+
+
 <divider textAlign="left"><h1>3.22.24</h1></divider>
 
 - Fix ModFS typo

@@ -1,5 +1,3 @@
-<!-- 
-
 <divider textAlign="left"><h1>3.23.25</h1></divider>
 
 In this update the settings system has been reworked. Some settings require a app restart.
@@ -21,8 +19,6 @@ In this update the settings system has been reworked. Some settings require a ap
 - Explore modules show now from where the modules comes
 - MMRL's Anti-Features a now fetch based for more security
 - Improved search
-
--->
 
 
 <divider textAlign="left"><h1>3.22.24</h1></divider>

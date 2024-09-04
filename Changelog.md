@@ -1,3 +1,11 @@
+<divider textAlign="left"><h1>3.23.26</h1></divider>
+
+- Updated **Japanese** by [@reindex-ot](https://github.com/reindex-ot)
+- Improved landing page
+- Improved Magisk install command
+- Improved installer and `Terminal`
+- Fixed root detection where the detection was triggered when modules included **Magisk**, **APD**, **APatch**, **KSU** or **KernelSU**
+
 <divider textAlign="left"><h1>3.23.25</h1></divider>
 
 In this update the settings system has been reworked. Some settings require a app restart.

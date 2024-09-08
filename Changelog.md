@@ -1,3 +1,11 @@
+<divider textAlign="left"><h1>3.24.26</h1></divider>
+
+- Improved installer
+- Reverted "Installed" tag to it's former form
+- Reverted verified tag and added back verified icon
+- Added multi-module install — for Explore and Local (beta)
+- Added a feature where you can open `*.zip` in MMRL to install them (beta)
+
 <divider textAlign="left"><h1>3.23.26</h1></divider>
 
 - Updated **Japanese** by [@reindex-ot](https://github.com/reindex-ot)

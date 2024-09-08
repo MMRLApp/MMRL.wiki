@@ -3,6 +3,7 @@
 - Improved installer
 - Reverted "Installed" tag to it's former form
 - Reverted verified tag and added back verified icon
+- Added "features" tag to explore cards
 - Added multi-module install — for Explore and Local (beta)
 - Added a feature where you can open `*.zip` in MMRL to install them (beta)
 

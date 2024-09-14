@@ -1,3 +1,20 @@
+<!-- Translators -->
+[@reindex-ot]: https://github.com/reindex-ot
+
+<divider textAlign="left"><h1>3.24.28</h1></divider>
+
+- Introduce Installer API V3
+- Fixed drawer not closing when back event is pressed
+- Updated **Japanese** by [@reindex-ot]
+- Updated ModFS to 1.4.2
+
+<divider textAlign="left"><h1>3.24.27</h1></divider>
+
+> [!NOTE]
+> This was a Play Store only update
+
+- Fixed `content://` paths
+
 <divider textAlign="left"><h1>3.24.26</h1></divider>
 
 - Improved installer
@@ -9,7 +26,7 @@
 
 <divider textAlign="left"><h1>3.23.26</h1></divider>
 
-- Updated **Japanese** by [@reindex-ot](https://github.com/reindex-ot)
+- Updated **Japanese** by [@reindex-ot]
 - Improved landing page
 - Improved Magisk install command
 - Improved installer and `Terminal`
@@ -20,7 +37,7 @@
 In this update the settings system has been reworked. Some settings require a app restart.
 
 - Added a landing page for browsers
-- Added **Japanese** by [@reindex-ot](https://github.com/reindex-ot)
+- Added **Japanese** by [@reindex-ot]
 - Added more robust logging
 - Added Telegram channel to the side menu
 - Side menu has now proper width for devices

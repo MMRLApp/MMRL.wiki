@@ -1,6 +1,14 @@
 <!-- Translators -->
 [@reindex-ot]: https://github.com/reindex-ot
 
+
+<divider textAlign="left"><h1>3.24.29</h1></divider>
+
+- Added missin methods to SuFile
+- Performance improvements (I tried)
+
+> If MMRL starts lagging for you, create a file name `/data/adb/mmrl/settings/disableHardwareAccelerated`
+
 <divider textAlign="left"><h1>3.24.28</h1></divider>
 
 - Introduce Installer API V3

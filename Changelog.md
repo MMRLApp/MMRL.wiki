@@ -2,6 +2,10 @@
 [@reindex-ot]: https://github.com/reindex-ot
 
 
+<divider textAlign="left"><h1>3.24.30</h1></divider>
+
+- Fixed `Shell.getRootManager()`
+
 <divider textAlign="left"><h1>3.24.29</h1></divider>
 
 - Added missin methods to SuFile

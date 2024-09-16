@@ -2,6 +2,13 @@
 [@reindex-ot]: https://github.com/reindex-ot
 
 
+<divider textAlign="left"><h1>3.24.31</h1></divider>
+
+- Added new `SuFile` methods
+- Improved install script handler
+- ModConf should now handle relative links correctly
+- Fixed `path`
+
 <divider textAlign="left"><h1>3.24.30</h1></divider>
 
 - Fixed `Shell.getRootManager()`

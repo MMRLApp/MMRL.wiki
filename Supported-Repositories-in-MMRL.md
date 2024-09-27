@@ -1,10 +1,12 @@
 [MRepoApp/magisk-modules-repo-util]: https://github.com/MRepoApp/magisk-modules-repo-util
 [Googlers-Repo/magisk-modules-repo-util]: https://github.com/Googlers-Repo/magisk-modules-repo-util
 
-### Notices
-
-- Repositories that use [MRepoApp/magisk-modules-repo-util] are still supported in MMRL, but may cause lags due missing properties.
-- If you start using [Googlers-Repo/magisk-modules-repo-util] you're about to drop support for MRepo. This format removes empty fields which are required by MRepo.
+> [!NOTE]
+>
+> - Repositories that use [MRepoApp/magisk-modules-repo-util] are still supported in MMRL, but may cause lags due missing properties.
+> - If you start using [Googlers-Repo/magisk-modules-repo-util] you're about to drop support for MRepo. This format removes empty fields which are required by MRepo.
+> 
+> **MMRL V4 is not MRepo, but is based on**.
 
 _Formats are now listed as following:_
 

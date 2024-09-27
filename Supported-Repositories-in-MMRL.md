@@ -43,7 +43,7 @@ magisk-modules-alt-repo.github.io/json-v2
 An repository that host external modules that may not follow the Magisk Module Format
 
 ```
-gr.Der_Googler.com/gmr
+gr.dergoogler.com/gmr
 ```
 
 [gmr-aubmit]: https://github.com/Googlers-Repo/gmr/issues/new?assignees=&labels=module&projects=&template=submission.yml&title=%5BModule%5D%3A+module_id

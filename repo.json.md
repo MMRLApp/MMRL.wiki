@@ -94,11 +94,14 @@ Example:
 
 ### category
 
+> [!CAUTION]
+> This property is not supported in MMRL V4 and above
+
 The category the module belongs to. This field is deprecated.
 
 Example:
 
-```json
+```jsonc
 "category": "Utility"
 ```
 
@@ -129,6 +132,9 @@ Example:
 ```
 
 ### note
+
+> [!CAUTION]
+> The `color` property is not supported in MMRL V4 and above
 
 An additional note for the module. This is an optional field, but if it's defined, the message field is required.
 

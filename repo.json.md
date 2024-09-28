@@ -2,8 +2,7 @@ The core of detailing to modules in [Googlers-Repo/magisk-modules-repo-util](htt
 
 ## Supported Repositories
 
-- [Googlers Magisk Repo](https://gr.dergoogler.com/gmr)
-- [Magisk Modules Alt Repo](https://magisk-modules-alt-repo.github.io/json-v2/)
+Every repository that uses the [GR Repo Format](https://github.com/Googlers-Repo/magisk-modules-repo-util) should support this feature.
 
 > [!TIP]
 > Non-array- and non-objects can also placed inside the `module.prop` file!

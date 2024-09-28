@@ -1,0 +1,5 @@
+- [Supported Repositories in MMRL](https://github.com/DerGoogler/MMRL/wiki/Supported-Repositories-in-MMRL)
+
+For developers
+
+- [`repo.json` documentation](https://github.com/DerGoogler/MMRL/wiki/repo.json)

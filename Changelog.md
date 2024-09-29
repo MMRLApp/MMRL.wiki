@@ -1,44 +1,72 @@
 <!-- Translators -->
 [@reindex-ot]: https://github.com/reindex-ot
 
+## 4.24.32
 
-<divider textAlign="left"><h1>3.24.32</h1></divider>
+> [!IMPORTANT]
+> Users that used the dev build may have to uninstall the app due to version code changes
+
+This is a huge update and introduces major version 4! This version is based on MRepo with all repos features that MMRL V3 has.
+
+Sadly there are features that have to go... listed below
+
+1. ModConf get's removed in this version because MMRL is now written in Kotlin. There is currently no good way to implant a feature like that in Kotlin.
+2. ModFS get's removed because there is no good reason to implant it too here.
+3. ModConf Standalone _(see 1.)_
+
+**But we're enchanted this MRepo fork version to support all of the [GR Repo Format](https://github.com/Googlers-Repo/magisk-modules-repo-util) features**
+
+- Added proper null handlers for some properties
+- Added support the `root` property to set a required root version for a module
+- Added `readme` support to module pages
+- Added support for `features` to display what a module can do _(service, post_mount etc)_
+- Added support for `note` to give developers a option to display important informations
+- Reworked the main repository screen, it displays now as cards
+- Added support for `cover`
+- Added options to hide verified icons, Anti-Features, covers etc
+- Added support for `categories`
+- Added support for `track.antifeatures`
+- Added support for repo config like `website`, `donate`, `submission`, `support` properties
+
+
+
+## 3.24.32
 
 *see 2.24.31*
 
-<divider textAlign="left"><h1>3.24.31</h1></divider>
+## 3.24.31
 
 - Added new `SuFile` methods
 - Improved install script handler
 - ModConf should now handle relative links correctly
 - Fixed `path`
 
-<divider textAlign="left"><h1>3.24.30</h1></divider>
+## 3.24.30
 
 - Fixed `Shell.getRootManager()`
 
-<divider textAlign="left"><h1>3.24.29</h1></divider>
+## 3.24.29
 
 - Added missin methods to SuFile
 - Performance improvements (I tried)
 
 > If MMRL starts lagging for you, create a file name `/data/adb/mmrl/settings/disableHardwareAccelerated`
 
-<divider textAlign="left"><h1>3.24.28</h1></divider>
+## 3.24.28
 
 - Introduce Installer API V3
 - Fixed drawer not closing when back event is pressed
 - Updated **Japanese** by [@reindex-ot]
 - Updated ModFS to 1.4.2
 
-<divider textAlign="left"><h1>3.24.27</h1></divider>
+## 3.24.27
 
 > [!NOTE]
 > This was a Play Store only update
 
 - Fixed `content://` paths
 
-<divider textAlign="left"><h1>3.24.26</h1></divider>
+## 3.24.26
 
 - Improved installer
 - Reverted "Installed" tag to it's former form
@@ -47,7 +75,7 @@
 - Added multi-module install — for Explore and Local (beta)
 - Added a feature where you can open `*.zip` in MMRL to install them (beta)
 
-<divider textAlign="left"><h1>3.23.26</h1></divider>
+## 3.23.26
 
 - Updated **Japanese** by [@reindex-ot]
 - Improved landing page
@@ -55,7 +83,7 @@
 - Improved installer and `Terminal`
 - Fixed root detection where the detection was triggered when modules included **Magisk**, **APD**, **APatch**, **KSU** or **KernelSU**
 
-<divider textAlign="left"><h1>3.23.25</h1></divider>
+## 3.23.25
 
 In this update the settings system has been reworked. Some settings require a app restart.
 
@@ -78,11 +106,11 @@ In this update the settings system has been reworked. Some settings require a ap
 - Improved search
 
 
-<divider textAlign="left"><h1>3.22.24</h1></divider>
+## 3.22.24
 
 - Fix ModFS typo
 
-<divider textAlign="left"><h1>3.22.23</h1></divider>
+## 3.22.23
 
 With this update we introducing ModConf Standalone and also... DROPPING... the module requirement to install other modules! Also includes security, privacy and general improvements.
 
@@ -109,7 +137,7 @@ This update introduces ModConf Standalone where developers can build third-party
 - `SuFile` doesn't have access to apk specific anymore. Paths like `/data/data/com.whatsapp`. We want to ensure that the app and ModConf is used in the right way.
 - Unfortunately the multi module option get removed in this update. The multi module was handled by MMRL-CLI.
 
-<divider textAlign="left"><h1>2.20.21</h1></divider>
+## 2.20.21
 
 - Added a error handle for actions outside activities. Does not affects modules and their configs. Does not catches theme errors.
 - Updated languages
@@ -120,13 +148,13 @@ This update introduces ModConf Standalone where developers can build third-party
 
 <!--
 
-<divider textAlign="left"><h1>2.20.20</h1></divider>
+## 2.20.20
 
 - Forgot to write a log????
 
 -->
 
-<divider textAlign="left"><h1>2.20.19</h1></divider>
+## 2.20.19
 
 - Handle old format better
 - Magisk Modules Alt Repo has been added to a default repo
@@ -144,14 +172,14 @@ const FlatList = BuildConfig.VERSION_CODE > 22020 ? require("flatlist-react") : 
 - Added partial GFM Alert support
 - Improved search
 
-<divider textAlign="left"><h1>2.19.18</h1></divider>
+## 2.19.18
 
 - Add support for new repo format
 - Made `DOMParser` and `XMLSerializer` accessible
 
 [Read more 🔗](https://dergoogler.com/mmrl-version-2-19-18-new-repo-format-and-enhanced-xml-support)
 
-<divider textAlign="left"><h1>2.19.17</h1></divider>
+## 2.19.17
 
 - Improved ModConf (require)
 - Added `XMLSerializer` to ModConf
@@ -162,7 +190,7 @@ const FlatList = BuildConfig.VERSION_CODE > 22020 ? require("flatlist-react") : 
 
 [Read more 🔗](https://dergoogler.com/mmrl-v2-19-17-enhanced-modconf-f-droid-debut-and-more)
 
-<divider textAlign="left"><h1>2.18.17</h1></divider>
+## 2.18.17
 
 This update comes with a brand new installer terminal and the release of the internal terminal API
 
@@ -180,12 +208,12 @@ Also ModConf received a breaking change this affects `Terminal`. This function h
 - Fixed a problem where the screenshots aren't scrollable
 - Download and install button has been combined together to save space
 
-<divider textAlign="left"><h1>2.17.16</h1></divider>
+## 2.17.16
 
 - Fixed Anti-Features always displaying
 - Fixed installer not opens when picked a single file
 
-<divider textAlign="left"><h1>2.17.15</h1></divider>
+## 2.17.15
 
 - Removed `$ZIPFILE`, `$ZIPFILES`, `$URL` and `$URLS` from installer environment
 - Removed new version popup
@@ -196,7 +224,7 @@ Also ModConf received a breaking change this affects `Terminal`. This function h
 - Added favicons
 - Updated blacklist
 
-<divider textAlign="left"><h1>2.16.13</h1></divider>
+## 2.16.13
 
 > Starting with this release you'll require <a module="mmrl" href="https://github.com/DerGoogler/MMRL-CLI/releases">MMRL-CLI</a> to use the installer or you use our provided [workarounds](https://github.com/DerGoogler/MMRL/blob/master/docs/ModFS.md#workarounds)
 
@@ -216,19 +244,19 @@ Also ModConf received a breaking change this affects `Terminal`. This function h
 
 
 
-<divider textAlign="left"><h1>2.15.12</h1></divider>
+## 2.15.12
 
 - Fixed Magisk detection
 - Updated dependencies
 
-<divider textAlign="left"><h1>2.15.11</h1></divider>
+## 2.15.11
 
 - Added Logcat activity
 - Added update icon to updated local module cards
 - Fixed install error where the installer returns exit code `500`
 - Fixed installer wrong bottom window insets
 
-<divider textAlign="left"><h1>2.15.10</h1></divider>
+## 2.15.10
 
 > [!NOTE]
 > Google Play as reported that a native library named `libGLESv2_adreno.so` causes the app to crash.
@@ -261,7 +289,7 @@ Also ModConf received a breaking change this affects `Terminal`. This function h
   <Image src="<ADB>/mmrl/assets/img.png" />
   ```
 
-<divider textAlign="left"><h1>2.14.10</h1></divider>
+## 2.14.10
 
 - Improved design
 - Installer handles better the error code
@@ -394,7 +422,7 @@ This update also brings new hooks
 
 </details>
 
-<divider textAlign="left"><h1>2.13.9</h1></divider>
+## 2.13.9
 
 - Testing new repo format
 - Due to the lack of usage of the FoxMMM properties we'll stop supporting these properties
@@ -432,18 +460,18 @@ In the page component the `backgroundStyle` attr has been changed
 <Page backgroundStyle={{ backgroundColor: "#000" }}>
 ```
 
-<divider textAlign="left"><h1>1.13.9</h1></divider>
+## 1.13.9
 
 - Removed clear text traffic
 
-<divider textAlign="left"><h1>1.13.8</h1></divider>
+## 1.13.8
 
 - Added [APatch](https://github.com/bmax121/APatch) support (beta)
 - Logo in ModConf are now PNGs
 - Fixed fab is shown when <a module="mmrl_install_tools" href="https://github.com/Googlers-Repo/mmrl_install_tools">MMRL Install Tools</a> isn't installed
 - Some other bug fixes
 
-<divider textAlign="left"><h1>1.12.8</h1></divider>
+## 1.12.8
 
 - Added many new imports to Module Configure
   - `@mmrl/os`
@@ -454,7 +482,7 @@ In the page component the `backgroundStyle` attr has been changed
 - You can now configure the toolbar yourself in Module Configure (<a href="https://github.com/DerGoogler/MMRL/pull/92" noIcon>\#93</a>)
 - Other improvements
 
-<divider textAlign="left"><h1>1.11.8</h1></divider>
+## 1.11.8
 
 - Added option to view images in a activity
 - ModConf may more affect the installer
@@ -463,13 +491,13 @@ In the page component the `backgroundStyle` attr has been changed
 - Besides `minKernelSU` has been added
 - Added developer notes (<a href="https://github.com/Googlers-Repo/magisk?tab=readme-ov-file#configure-your-module-page-in-mmrl" noIcon>read more</a>)
 
-<divider textAlign="left"><h1>1.10.7</h1></divider>
+## 1.10.7
 
 - Improved Magisk detection
 - Updated API access point
 - Removed "Enable local install" from settings
 
-<divider textAlign="left"><h1>1.10.6</h1></divider>
+## 1.10.6
 
 - Added new functions to Module Configure ([YAML](https://www.npmjs.com/package/yaml) and [INI](https://www.npmjs.com/package/ini), use like [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
 - Reworked AboutActivity (shows now user- and group id)
@@ -479,7 +507,7 @@ In the page component the `backgroundStyle` attr has been changed
 - Supporting now user change via KernelSU
 - Supporting now repoless update json
 
-<divider textAlign="left"><h1>1.9.6</h1></divider>
+## 1.9.6
 
 > Module Configure don't work or you get an error? Use `resetprop` to remove configured system properties, like `restprop --delete persist.mmrlini.curl`
 
@@ -487,7 +515,7 @@ In the page component the `backgroundStyle` attr has been changed
 - Fixed Module Configure ([#55](https://github.com/DerGoogler/MMRL/issues/55))
 - Some other improvements
 
-<divider textAlign="left"><h1>1.9.5</h1></divider>
+## 1.9.5
 
 ## Breaking changes
 
@@ -557,7 +585,7 @@ function getconf {
 
 > [Full API changes](https://github.com/DerGoogler/MMRL/pull/48)
 
-<divider textAlign="left"><h1>1.8.5</h1></divider>
+## 1.8.5
 
 - Design changes
 - ModConf changes/addings
@@ -755,12 +783,12 @@ function InstallToolsConfig() {
 export default InstallToolsConfig;
 ```
 
-<divider textAlign="left"><h1>1.7.5</h1></divider>
+## 1.7.5
 
 - Fixed a bug were the app is trying to grain monet colors on non-Android 12 roms
 - Some terminal improvements
 
-<divider textAlign="left"><h1>1.7.4</h1></divider>
+## 1.7.4
 
 <h4><strong>IF YOU FACE A "We're it a brick", PLEASE OPEN SETTINGS AND DELETE YOUR LOCAL REPOS.</strong></h4>
 
@@ -776,18 +804,18 @@ export default InstallToolsConfig;
 - **The explore installer may be unstable and varies by device or rom**
 - Avoid installing big modules such as `GCC` and `code-server`, it may crashes the app
 
-<divider textAlign="left"><h1>1.7.3</h1></divider>
+## 1.7.3
 
 *Nothing provided*
 
-<divider textAlign="left"><h1>1.7.1</h1></divider>
+## 1.7.1
 
 - ModConf improvements
 - Added a About activity
 - Added a build date
 - "Last update" includes now hour and minutes
 
-<divider textAlign="left"><h1>1.7.0</h1></divider>
+## 1.7.0
 
 Introduce **ModConf** the tool which can change MMRLs module system, allowing users with the know-how to change specific paths.
 
@@ -796,7 +824,7 @@ Introduce **ModConf** the tool which can change MMRLs module system, allowing us
 - Splitting MMRL app into their architecture's 
 - Others
 
-<divider textAlign="left"><h1>1.6.5</h1></divider>
+## 1.6.5
 
 <img height="500" src="https://github.com/DerGoogler/MMRL/assets/54764558/e46614a8-f058-4807-99ed-6c732506593e" noOpen/>
 
@@ -814,13 +842,13 @@ Allowing installation with Magisk and KernelSU CLI and a new way to detect Magis
 
 If you get an crash while opening your local repositories, don't worry. Simply open settings from there and clear your local repositories.
 
-<divider textAlign="left"><h1>1.6.4</h1></divider>
+## 1.6.4
 
 - Added filters in explore tab
 - Fixed DAPI preview crash
 - Other minor fixes
 
-<divider textAlign="left"><h1>1.6.3</h1></divider>
+## 1.6.3
 
 - Users are now able to copy the content of code boxes
 - Improved the updating date of modules
@@ -849,7 +877,7 @@ If you get an crash while opening your local repositories, don't worry. Simply o
 - Added a check for low quality modules
 - Some D-API improvements
 
-<divider textAlign="left"><h1>1.6.1</h1></divider>
+## 1.6.1
 
 - Added comments to modules (can also disabled via your `module.prop` file)
 - Added an Activity to view the module specs
@@ -878,7 +906,7 @@ Allows you preview description before you release it to MMRL!
 <img src="https://github.com/DerGoogler/MMRL/assets/54764558/df9ff8fa-3a09-4bb7-86a0-72932c6d4e9b"/>
 
 
-<divider textAlign="left"><h1>1.6.0 (Beta)</h1></divider>
+## 1.6.0 (Beta)
 
 - Complete redesign
 - Intoduce custom repos
@@ -889,7 +917,7 @@ Allows you preview description before you release it to MMRL!
 - Improved dark mode
 - Improved search
 
-<divider textAlign="left"><h1>1.4.1</h1></divider>
+## 1.4.1
 
 - Fix white statusbar
 - Design improvements

@@ -30,4 +30,4 @@ Sadly there are features that have to go... listed below
 
 
 
-Looking for older changelogs? [Click here](https://github.com/DerGoogler/MMRL/wiki/Changelog-(Old)).
+Looking for older changelog? [Click here](https://github.com/DerGoogler/MMRL/wiki/Changelog-(Old)).

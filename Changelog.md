@@ -1,6 +1,15 @@
 <!-- Translators -->
 [@reindex-ot]: https://github.com/reindex-ot
 
+## 4.25.32
+
+- Updated strings
+- Added back old repo list. You can choose between detailed and compact
+- Added reboot protection (enabled by default)
+- Added changelog to settings
+- Added option to turn on text wrap
+- Organized settings tab
+
 ## 4.24.32
 
 > [!IMPORTANT]

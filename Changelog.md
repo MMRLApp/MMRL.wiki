@@ -1,6 +1,14 @@
 <!-- Translators -->
 [@reindex-ot]: https://github.com/reindex-ot
 
+## 4.25.33
+
+- Moved provider info to about
+- Using custom tabs to open link
+- Some fixes
+
+> Weblate? No. I don't fuck around with their setup nor having interest for it.
+
 ## 4.25.32
 
 - Updated strings

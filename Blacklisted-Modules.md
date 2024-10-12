@@ -27,8 +27,7 @@ Reason:
 - Includes APK without source
 - Includes obfuscated scripts
 
-> In general the modules from __CRANKV2__ should be avoided.
-
+> In general the modules from _CRANKV2_ should be avoided.
 
 ## STRPxZRAM
 
@@ -40,6 +39,7 @@ Reason:
 - Sends device specs to external server
 - Includes obfuscated scripts
 
+> In general the modules from _CRANKV2_ should be avoided.
 
 ## STRPxSPOOFER
 
@@ -51,6 +51,7 @@ Reason:
 - Sends device specs to external server
 - Includes obfuscated scripts
 
+> In general the modules from _CRANKV2_ should be avoided.
 
 ## zygisk_shamiko
 

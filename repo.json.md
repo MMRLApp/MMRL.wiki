@@ -7,7 +7,7 @@ Every repository that uses the [GR Repo Format](https://github.com/Googlers-Repo
 > [!TIP]
 > Non-array- and non-objects can also placed inside the `module.prop` file!
 > 
-> To use this feature you need to create a file named `common/repo.json` in you module root folder
+> To use this feature you need to create a file named `common/repo.json` in your module root folder
 
 ### support
 

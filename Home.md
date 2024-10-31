@@ -2,7 +2,6 @@
 
 - [Supported Repositories in MMRL](https://github.com/DerGoogler/MMRL/wiki/Supported-Repositories-in-MMRL)
 - [Changelog](https://github.com/DerGoogler/MMRL/wiki/Changelog)
-- [Blacklisted Modules](https://github.com/DerGoogler/MMRL/wiki/Blacklisted-Modules)
 
 For developers
 

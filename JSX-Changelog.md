@@ -1,1 +1,0 @@
-export default () => "Changelog is not available in this version of MMRL. Please move to MMRL V4.";

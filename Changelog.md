@@ -1,5 +1,30 @@
 <!-- Translators -->
 [@reindex-ot]: https://github.com/reindex-ot
+[@muhammadbahaa2001]: https://github.com/muhammadbahaa2001
+[@Daviteusz]: https://github.com/Daviteusz
+
+## 4.26.33
+
+- Added ModConf back as *ModConf Compose* (undocumented)
+- Updated Japanese by [@reindex-ot]
+- Updated Arabic by [@muhammadbahaa2001]
+- Fixed a issue where the reboot button wasn't clickable
+- Added a screen to add recommended repos
+- Added a screen to view blacklist modules (doesn't affect experience)
+- Added the ability to use your own date format/pattern
+- Improved module notes
+  - Notes that have `Deprecated` in the tittle will display with a red background
+- Improved Markdown a bit
+- Updated Polish by [@Daviteusz]
+- Added a label to "@" in repositories
+- Added a functionality to keep the screen on when installing modules
+- Pressing on a bottom bar item take you back to the root
+- Fixed a issue where the search forgets the entered text
+- Added some events like halloween, christmas etc
+- Added option to choose your start page (repositories or modules)
+- Added the ability to filter module by `id:`, `name:`, `author:` or `category:` (only for online modules)
+- Improved screenshots padding
+- Replaced title with app icon
 
 ## 4.25.33
 

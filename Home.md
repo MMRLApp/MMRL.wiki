@@ -1,7 +1,7 @@
 ## MMRL Resources
 
 - [Supported Repositories in MMRL](https://mmrl.dergoogler.com/repositories)
-- [Changelog](https://github.com/DerGoogler/MMRL/wiki/Changelog)
+- [Changelog](https://mmrl.dergoogler.com/changelog)
 
 For developers
 

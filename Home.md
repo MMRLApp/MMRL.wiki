@@ -5,5 +5,5 @@
 
 For developers
 
-- [`repo.json` documentation](https://github.com/DerGoogler/MMRL/wiki/repo.json)
-- [ModConf Compose](https://github.com/DerGoogler/MMRL/wiki/ModConf-Compose)
+- [`repo.json` documentation](https://github.com/DerGoogler/MMRL/blob/master/docs/WEBUI.md)
+- [WebUI documentation](https://github.com/DerGoogler/MMRL/blob/master/docs/REPO-JSON.md)
